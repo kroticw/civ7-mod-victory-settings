@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_GROUPID_VICTORYOPTIONS" Language="ru_RU">
+			<Text>Условия победы</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_MILITARY" Language="ru_RU">
+			<Text>Военная победа</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_MILITARY_DESC" Language="ru_RU">
+			<Text>Включить или отключить военную победу (путь наследия) во всех эпохах.</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_SCIENCE" Language="ru_RU">
+			<Text>Научная победа</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_SCIENCE_DESC" Language="ru_RU">
+			<Text>Включить или отключить научную победу (путь наследия) во всех эпохах.</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_ECONOMIC" Language="ru_RU">
+			<Text>Экономическая победа</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_ECONOMIC_DESC" Language="ru_RU">
+			<Text>Включить или отключить экономическую победу (путь наследия) во всех эпохах.</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_CULTURE" Language="ru_RU">
+			<Text>Культурная победа</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_CULTURE_DESC" Language="ru_RU">
+			<Text>Включить или отключить культурную победу (путь наследия) во всех эпохах.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_GROUPID_PROGRESSIONOPTIONS" Language="ru_RU">
+			<Text>Прогресс эпохи</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_PLAYER_ELIMINATED" Language="ru_RU">
+			<Text>Устранение игрока</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_PLAYER_ELIMINATED_DESC" Language="ru_RU">
+			<Text>Должен ли прогресс эпохи увеличиваться при устранении игроков?</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

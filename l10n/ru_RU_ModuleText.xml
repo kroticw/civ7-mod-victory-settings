@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_VICTORY_SETTINGS" Language="ru_RU">
+			<Text>Расширенные настройки — условия победы</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_VICTORY_SETTINGS_DESC" Language="ru_RU">
+			<Text>Добавляет в расширенные настройки игры переключатели для отключения отдельных условий победы (путей наследия) во всех эпохах, а также параметр прогресса эпохи.</Text>
+		</Replace>
+	</LocalizedText>
+</Database>

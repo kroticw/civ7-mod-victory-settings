@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="victory-settings" version="1"
+<Mod id="victory-settings" version="2"
 	xmlns="ModInfo">
 	<Properties>
 		<Name>LOC_MODULE_VICTORY_SETTINGS</Name>
@@ -121,15 +121,8 @@
 					<Value>0</Value>
 			</ConfigurationValueMatches>
 		</Criteria>
-		
-		<!-- Age Progression-->
-		<Criteria id="age-progression-turn-counter-disabled">
-			<ConfigurationValueMatches>
-					<Group>Game</Group>
-					<ConfigurationId>AgeProgressionFromTurnCounterEnabled</ConfigurationId>
-					<Value>0</Value>
-			</ConfigurationValueMatches>
-		</Criteria>
+
+		<!-- Age Progression -->
 		<Criteria id="age-progression-player-eliminated-disabled">
 			<ConfigurationValueMatches>
 					<Group>Game</Group>
@@ -139,43 +132,22 @@
 		</Criteria>
 	</ActionCriteria>
 	<ActionGroups>
-		<!-- Shell -->
+		<!-- Shell: register setup parameters + their localized text -->
 		<ActionGroup id="core-shell-victory-settings" scope="shell" criteria="always">
 			<Actions>
 				<UpdateDatabase>
 					<Item>data/core/config/SetupParameters.xml</Item>
-					<Item locale="de_DE">l10n/de_DE_Text.xml</Item>
 				</UpdateDatabase>
 
 				<UpdateText>
 					<Item>text/en_us/PanelText.xml</Item>
-
 					<Item locale="de_DE">l10n/de_DE_PanelText.xml</Item>
+					<Item locale="ru_RU">l10n/ru_RU_PanelText.xml</Item>
 				</UpdateText>
-
-				<UIScripts>
-					<Item>ui/core/create-panels/advanced-options-panel.js</Item>
-				</UIScripts>
 			</Actions>
 		</ActionGroup>
 
-		<!-- Game UI -->
-		<ActionGroup id="base-standard-victory-advisor" scope="game" criteria="always">
-			<Actions>
-				<UIScripts>
-					<Item>ui/base-standard/victory-progress/panel-advisor-victory.js</Item>
-				</UIScripts>
-			</Actions>
-		</ActionGroup>
-
-		<!-- Progression -->
-		<ActionGroup id="age-progression-turn-counter-disable" scope="game" criteria="age-progression-turn-counter-disabled">
-			<Actions>
-				<UpdateDatabase>
-					<Item>data/age-progression-turn-counter-disabled.xml</Item>
-				</UpdateDatabase>
-			</Actions>
-		</ActionGroup>
+		<!-- Age Progression -->
 		<ActionGroup id="age-progression-player-eliminated-disable" scope="game" criteria="age-progression-player-eliminated-disabled">
 			<Actions>
 				<UpdateDatabase>
@@ -276,6 +248,7 @@
 	</ActionGroups>
 	<LocalizedText>
 		<File>text/en_us/ModuleText.xml</File>
-		<File>l10n/ModuleText.xml</File>
+		<File>l10n/de_DE_ModuleText.xml</File>
+		<File>l10n/ru_RU_ModuleText.xml</File>
 	</LocalizedText>
 </Mod>

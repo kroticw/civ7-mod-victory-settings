@@ -5,7 +5,7 @@
 			<Text>Advanced Options - Victory Conditions</Text>
 		</Row>
 		<Row Tag="LOC_MODULE_VICTORY_SETTINGS_DESC">
-			<Text>Prevents selected victory conditions and the selection of AI strategies for them.</Text>
+			<Text>Adds advanced game-setup toggles to disable individual victory conditions (legacy paths) across all ages, plus an age-progression option.</Text>
 		</Row>
 	</EnglishText>
 </Database>
