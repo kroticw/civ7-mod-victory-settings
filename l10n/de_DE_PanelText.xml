@@ -1,49 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Database>
-  <LocalizedText>
-    <Replace Tag="LOC_GROUPID_VICTORYOPTIONS" Language="de_DE">
-      <Text>Siegbedingungen</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_MILITARY" Language="de_DE">
-      <Text>Militärsieg</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_MILITARY_DESC" Language="de_DE">
-      <Text>Militär Siegbedingungen ein- oder ausstellen</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_SCIENCE" Language="de_DE">
-      <Text>Wissenschaftssieg</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_SCIENCE_DESC" Language="de_DE">
-      <Text>Wissenschaft Siegbedingungen ein- oder ausstellen</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_ECONOMIC" Language="de_DE">
-      <Text>Wirtschaftssieg</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_ECONOMIC_DESC" Language="de_DE">
-      <Text>Wirtschaft Siegbedingungen ein- oder ausstellen</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_CULTURE" Language="de_DE">
-      <Text>Kultursieg</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_CULTURE_DESC" Language="de_DE">
-      <Text>Kultur Siegbedingungen ein- oder ausstellen</Text>
-    </Replace>
+	<LocalizedText>
+		<Replace Tag="LOC_GROUPID_VICTORYOPTIONS" Language="de_DE">
+			<Text>Siegbedingungen</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_MILITARY" Language="de_DE">
+			<Text>Militärsieg</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_MILITARY_DESC" Language="de_DE">
+			<Text>Den Militärsieg (Legacy-Pfad) in allen Zeitaltern aktivieren oder deaktivieren.</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_SCIENCE" Language="de_DE">
+			<Text>Wissenschaftssieg</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_SCIENCE_DESC" Language="de_DE">
+			<Text>Den Wissenschaftssieg (Legacy-Pfad) in allen Zeitaltern aktivieren oder deaktivieren.</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_ECONOMIC" Language="de_DE">
+			<Text>Wirtschaftssieg</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_ECONOMIC_DESC" Language="de_DE">
+			<Text>Den Wirtschaftssieg (Legacy-Pfad) in allen Zeitaltern aktivieren oder deaktivieren.</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_CULTURE" Language="de_DE">
+			<Text>Kultursieg</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_VICTORY_CONDITIONS_CULTURE_DESC" Language="de_DE">
+			<Text>Den Kultursieg (Legacy-Pfad) in allen Zeitaltern aktivieren oder deaktivieren.</Text>
+		</Replace>
 
-    <Replace Tag="LOC_GROUPID_PROGRESSIONOPTIONS" Language="de_DE">
-      <Text>Zeitalter Fortschritt</Text>
-    </Replace>
-    <Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_TURN_COUNTER" Language="de_DE">
-      <Text>Runden</Text>
-    </Replace>
-        <Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_TURN_COUNTER_DESC" Language="de_DE">
-      <Text>Soll durch die Rundenzahl der Fortschritt erhöht werden ein?</Text>
-    </Replace>
-
-    <Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_PLAYER_ELIMINATED" Language="de_DE">
-      <Text>Spieler-Eliminierung</Text>
-    </Replace>
-        <Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_PLAYER_ELIMINATED_DESC" Language="de_DE">
-      <Text>Soll durch die Eliminierung von Spielern der Fortschritt erhöht werden ein?</Text>
-    </Replace>
-  </LocalizedText>
+		<Replace Tag="LOC_GROUPID_PROGRESSIONOPTIONS" Language="de_DE">
+			<Text>Zeitalterfortschritt</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_PLAYER_ELIMINATED" Language="de_DE">
+			<Text>Spieler-Eliminierung</Text>
+		</Replace>
+		<Replace Tag="LOC_ADVANCED_OPTIONS_PROGRESSION_PLAYER_ELIMINATED_DESC" Language="de_DE">
+			<Text>Soll der Zeitalterfortschritt durch die Eliminierung von Spielern erhöht werden?</Text>
+		</Replace>
+	</LocalizedText>
 </Database>

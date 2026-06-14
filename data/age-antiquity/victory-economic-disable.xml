@@ -1,26 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Database>
-  <Strategies>
-    <Update>
-      <Where LegacyPathType="LEGACY_PATH_ANTIQUITY_ECONOMIC"/>
-      <Set MinNumConditionsNeeded='100'/>
-    </Update>
-
-    <Update>
-      <Where LegacyPathType="LEGACY_PATH_ANTIQUITY_ECONOMIC"/>
-      <Set MaxNumConditionsNeeded='100'/>
-    </Update>
-
-    <Update>
-      <Where LegacyPathType='LEGACY_PATH_ANTIQUITY_ECONOMIC'/>
-      <Set MinConditionPercentage='100'/>
-    </Update>
-  </Strategies>
-
-  <AgeProgressionMilestones>
-    <Update>
-      <Where LegacyPathType='LEGACY_PATH_ANTIQUITY_ECONOMIC'/>
-      <Set AgeProgressionAmount='0'/>
-    </Update>
-	</AgeProgressionMilestones>
+	<!-- Disable the ECONOMIC victory (legacy path) for ANTIQUITY on Civ VII 1.4.0+.
+	     EnabledByDefault=0 removes the path from VictoryManager.enabledLegacyPathDefinitions. -->
+	<LegacyPaths>
+		<Update>
+			<Where LegacyPathType="LEGACY_PATH_ANTIQUITY_ECONOMIC"/>
+			<Set EnabledByDefault="0"/>
+		</Update>
+	</LegacyPaths>
 </Database>

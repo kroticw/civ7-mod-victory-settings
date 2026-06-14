@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Database>
-  <LocalizedText>
-    <Replace Tag="LOC_MODULE_VICTORY_SETTINGS" Language="de_DE">
-      <Text>Erweiterte Optionen - Siegbedingungen</Text>
-    </Replace>
-    <Replace Tag="LOC_MODULE_VICTORY_SETTINGS_DESC" Language="de_DE">
-      <Text>Verhindert ausgewählte Siegbedingunen und die Auswahl der KI-Strategien dafür.</Text>
-    </Replace>
-  </LocalizedText>
+	<LocalizedText>
+		<Replace Tag="LOC_MODULE_VICTORY_SETTINGS" Language="de_DE">
+			<Text>Erweiterte Optionen - Siegbedingungen</Text>
+		</Replace>
+		<Replace Tag="LOC_MODULE_VICTORY_SETTINGS_DESC" Language="de_DE">
+			<Text>Fügt den erweiterten Spieloptionen Schalter hinzu, um einzelne Siegbedingungen (Legacy-Pfade) in allen Zeitaltern zu deaktivieren, sowie eine Zeitalterfortschritt-Option.</Text>
+		</Replace>
+	</LocalizedText>
 </Database>

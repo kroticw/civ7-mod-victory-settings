@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# JetBrains IDE
+.idea/
+
+# Node
+node_modules/
